@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+background: #f0efef;
+}
+
+.container {
+    max-width: 412px;
+    width: 100%;
+    height: 100vh;
+    margin: 0 auto;
+    background: #fff;
+}
+.language {
+    font-size: 16px;
+    color: #C5C5C5;
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 40px;
+    cursor: pointer;
+}
+.insta_txt {
+    margin: 50px 0 0 110px;
+}
+.btn {
+    width: 288px;
+    height: 36px;
+    background: #1877F2;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    margin: 40px 62px;
+    cursor: pointer;
+}
+.facebook {
+    position: absolute;
+}
+.span_txt {
+    font-size: 16px;
+    color: #FFF9F9;
+    margin: 20px 0 0 30px;
+}
+.hr_card {
+    display: flex;
+    justify-content: space-between;
+    width: 320px;
+    height: 18px;
+    margin: 30px 44px;
+}
+hr {
+    width: 120px;
+    height: 1px;
+    margin-top: 6px;
+}
+.or {
+    color: #c5c5c5;
+    font-size: 16px;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+.input_card {
+    width: 290px;
+    height: 92px;
+    margin: 20px 60px;
+}
+input {
+    width: 290px;
+    margin: 5px 0;
+    height: 42px;
+    border: none;
+    outline: none;
+    border: 1px solid #c5c5c5;
+    border-radius: 6px;
+    background: #E0dddd;
+    padding-left: 24px;
+    cursor: pointer;
+}
+.forgot {
+    width: 114px;
+    height: 18px;
+    font-family: sans-serif;
+    color: #1877F2;
+    font-size: 12px;
+    margin: 8px 0 0 195px;
+}
+ 
+.login_in {
+    width: 288px;
+    height: 35px;
+    background: #1877F2;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    margin: 30px 0;
+}
+.dontHave {
+    width: 218px;
+    height: 29px;
+    color: #AEA9A9;
+    font-family: sans-serif;
+    font-size: 15px;
+    margin-left: 35px;
+}
+.sign_up {
+    color: #267FF3;
+}
